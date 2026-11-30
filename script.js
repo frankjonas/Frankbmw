@@ -1,1 +1,1 @@
-alert("click image to continue!");
+alert("click on image to continue!");
